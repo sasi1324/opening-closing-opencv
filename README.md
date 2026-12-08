@@ -57,8 +57,8 @@ Compare the original, opened, and closed images.
 
 ## Developed By
 
-### Name: Tamil Pavalan M       
-### Register No: 212223110058
+### Name: Sasinthara S   
+### Reg. No: 212223110045
 
 ## Program
 ```
@@ -69,7 +69,7 @@ import matplotlib.pyplot as plt
 image = np.zeros((500, 500, 3), dtype=np.uint8)
 # Add text on the image using cv2.putText
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'TAMIL PAVALAN', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+cv2.putText(image, 'SASINTHARA S', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 array([[[0, 0, 0],
         [0, 0, 0],
         [0, 0, 0],
@@ -151,7 +151,7 @@ plt.show()
 - The input image is displayed.
 - The image serves as the source for morphological processing.
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/fbabbf7e-f648-4968-877e-ff8f6bc73e9e" />
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/e67cea27-4e9c-4f70-8a97-b16def22a357" />
 
 ### Opening Operation
 
@@ -161,7 +161,7 @@ plt.show()
 - Thin protrusions and isolated pixels are eliminated.
 - Object boundaries become smoother.
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/c9134493-fd99-43d0-a634-28fad2b1fc45" />
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/9a03b0c5-cae3-4df9-a302-b6b4a99a3ae9" />
 
 ### Closing Operation
 
@@ -171,7 +171,7 @@ plt.show()
 - Broken regions are connected.
 - Object boundaries become more continuous.
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/25ad567d-c8e7-4a04-909b-0a5f2b3c54c5" />
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/257e16b7-cb7d-4db4-93b0-1a3d3dfc78cb" />
 
 ## Applications
 
